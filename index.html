@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAS Pengolahan Citra Digital</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Aplikasi Pengolahan Citra Digital</h1>
+  <small>UAS Pengolahan Citra Digital PSDKU &nbsp;|&nbsp; Nama: Ayu Wardani &nbsp;|&nbsp; NPM: 2517053014</small>
+</header>
+<main>
+  <section id="left" class="panel">
+    <h2>1. Citra masukan</h2>
+    <div class="prev">
+      <div><canvas id="pA"></canvas>Citra A<input type="file" id="fA" accept="image/*"></div>
+      <div><canvas id="pB"></canvas>Citra B<input type="file" id="fB" accept="image/*"></div>
+    </div>
+    <h2 style="margin-top:18px">2. Pilih operasi</h2>
+    <select id="op"></select>
+    <div id="params"></div>
+    <div class="info" id="info"></div>
+  </section>
+  <section id="right" class="panel">
+    <h2>3. Hasil</h2>
+    <div id="out"></div>
+  </section>
+</main>
+<footer>Pengolahan Citra Digital · JavaScript &amp; HTML5 Canvas</footer>
+<script src="app.js"></script>
+</body>
+</html>

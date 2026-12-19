@@ -1,0 +1,29 @@
+:root { --bg1:#fff5f8; --bg2:#ffe3ec; --card:rgba(255,255,255,.75); --line:#f6c9d8;
+        --text:#4a2c3a; --muted:#8c6678; --accent:#e56b9f; --accent2:#f4a6c6; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:"Segoe UI",Calibri,Arial,sans-serif; color:var(--text);
+       background:linear-gradient(135deg,var(--bg1),var(--bg2)) fixed; min-height:100vh; }
+header { padding:28px 32px 10px; }
+header h1 { margin:0; font-size:30px; color:var(--accent); letter-spacing:.3px; }
+header small { display:block; margin-top:6px; color:var(--muted); font-size:14px; }
+main { display:flex; flex-wrap:wrap; gap:22px; padding:18px 32px 32px; align-items:flex-start; }
+.panel { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px;
+         box-shadow:0 8px 24px rgba(229,107,159,.15); }
+#left { width:340px; } #right { flex:1; min-width:320px; }
+h2 { margin:0 0 12px; font-size:14px; text-transform:uppercase; letter-spacing:1.2px; color:var(--accent); }
+.prev { display:flex; gap:10px; margin-bottom:10px; }
+.prev > div { flex:1; font-size:12px; color:var(--muted); text-align:center; }
+.prev canvas { width:100%; min-height:70px; border-radius:12px; border:1px dashed var(--accent2); background:#fff; margin-bottom:6px; }
+input[type=file] { width:100%; font-size:11px; color:var(--muted); }
+input[type=file]::file-selector-button { background:var(--accent2); color:#4a1d33; border:0; border-radius:8px; padding:4px 9px; cursor:pointer; margin-right:6px; }
+select { width:100%; padding:10px; border-radius:12px; border:1px solid var(--line); background:#fff; color:var(--text); font-size:14px; margin-bottom:12px; }
+.p { margin:10px 0; font-size:14px; color:var(--muted); } .p b { color:var(--accent); }
+.p input { width:100%; accent-color:var(--accent); }
+.info { margin-top:14px; padding:12px 14px; font-size:13px; line-height:1.55; background:#ffeef4; border-left:4px solid var(--accent2); border-radius:10px; }
+#out { display:flex; flex-wrap:wrap; gap:16px; }
+#out > div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:10px; font-size:13px; color:var(--muted); text-align:center; transition:transform .2s; }
+#out > div:hover { transform:translateY(-3px); }
+#out canvas { max-width:100%; border-radius:8px; margin-bottom:6px; }
+#out > div[style] { background:none; border:0; text-align:left; padding:0; }
+footer { text-align:center; padding:0 0 24px; color:var(--muted); font-size:12px; }
+@media (max-width:760px) { #left { width:100%; } header, main { padding-left:16px; padding-right:16px; } }
